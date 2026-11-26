@@ -7,11 +7,6 @@ Un petit quiz interactif en 8 questions autour de nos habitudes et réflexes du 
 - Licence : Usage éducatif ouvert (Polytechnique Montréal).
 - Fichier : `donnees/etes_vous_special.csv` (environ 560 Ko).
 
-## Organisation du travail avec Git
-- `main` contient toujours une version qui passe les tests (CI verte).
-- Chaque tâche se fait sur une **branche courte** créée à partir de `main` à jour (`donnees`, `modele`, `interface`, `docs`…).
-- On fusionne dans `main`, une fois la CI verte, et on supprime la branche.
-- Messages de commit courts et clairs, sous la forme « Ajout de… », « Correction de… », « Modification de… ».
 
 ## Installation et lancement
 ```
